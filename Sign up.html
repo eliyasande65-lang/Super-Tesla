@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Super Tesla</title>
+    <link rel="stylesheet" href="style.css" />
+    <style>
+        body {
+            background-color:palegoldenrod;
+        }
+
+        forms {
+            margin-left: 320px;
+            margin-top: 540px;
+            border: 1px solid white;
+            width: 340px;
+            height: 550px;
+            padding-left: 10px;
+            padding-top: 20px;
+            background-color: gold;
+            border-radius: 20px;
+        }
+
+        input {
+            width: 300px;
+            height: 45px;
+            margin-left: 10px;
+            border-radius: 18px;
+            border: 1px solid grey;
+            margin-top: 5px;
+            font-weight: bold;
+            border-width: 3px;
+            border-color: aqua;
+        }
+
+        textarea {
+            width: 300px;
+            margin-left: 10px;
+            height: 30px;
+            border-radius: 10px;
+            border-width: 3px;
+            border-color: aqua;
+        }
+
+        button {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: red;
+            color: white;
+            border-radius: 5px;
+            margin-left: 20px;
+            width: 130px;
+            height: 40px;
+            border-radius: 20px;
+            border-color: aqua;
+            border-width: 3px;
+            font-weight: bold
+        }
+
+        .btn2 {
+            background-color: red;
+            color: black;
+        }
+
+        h1 {
+            text-align: center;
+            color: blue;
+            font-weight: bold;
+        }
+
+        select {
+            margin-left: 20px;
+            width: 130px;
+            height: 30px;
+            border-radius: 20px;
+            border-color: aqua;
+            margin-bottom: 10px;
+            border-width: 3px
+        }
+
+        img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50px;
+            margin-right: 20px;
+            margin-bottom: 20px;
+            margin-left: 0px;
+        }
+
+        input[type="checkbox"] {
+            transform: scale(0.6);
+            margin: 5px;
+            border-radius: 2px;
+            background-color: blueviolet;
+            border-width: 3px;
+            border-color: aqua;
+        }
+
+        label {
+            margin-left: 10px;
+            margin: 5px;
+            margin-bottom: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        input[type="file"] {
+            background-color: darkgreen;
+        }
+    </style>
+</head>
+<body>
+    <img src="C:\Users\eliya\OneDrive\Desktop\logo.png"/>
+    <form>
+        <h1>Sign up to Super Tesla and start trading</h1>
+        <label>Full Name</label><br />
+        <input type="text" name="Full Name" placeholder="Enter Full Name" /><br /><br />
+        <label>Email Address</label><br />
+        <input type="email" name="Email Address" placeholder="Enter valid email address" /><br /><br />
+        <label>Set password</label><br />
+        <input type="password" name="Set password" placeholder="set your password" /><br /><br />
+        <label>Country</label><br />
+        <select>
+            <option>Kenya</option>
+            <option>Uganda</option>
+            <option>Tanzania</option>
+            <option>Rwanda</option>
+            <option>Burundi</option>
+            <option>Ethiopia</option>
+            <option>Somalia</option>
+            <option>DRC</option>
+            <option>Mozambique</option>
+            <option>Others</option>
+        </select>
+        <h4>Finalise</h4>
+        <label>Rules and regulations</label><br />
+        <select>
+            <option>I know the rules</option>
+            <option>I know what the organization is all about</option>
+            <option>I don't know the rules but I know what the organization is all about'</option>
+            <option>I'm new here'</option>
+        </select><br /><br />
+        <label>Where did you hear about us?</label><br />
+        <select>
+            <option>From Facebook</option>
+            <option>From a friend</option>
+            <option>From X</option>
+            <option>From the internet</option>
+        </select><br /><br />
+        <label>Describe yourself</label><br />
+        <textarea name="Why are you joining Super Tesla" id="" cols="25" rows="5" placeholder="Why are you joining Super Tesla"></textarea><br /><br />
+        <label>Upload both faces of national ID</label><br />
+        <input type="file" name="Upload ID" /><br /><br />
+        <label>I agree to the terms and conditions</label><br />
+        <input type="checkbox" name="I agree to the terms and conditions" /><br /><br />
+        <button class="btn1">Cancel</button>
+        <button id="btn2"><a href="login.html">Submit</a></button>
+    </form>
+</body>
+</html>
